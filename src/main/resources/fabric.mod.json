@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "glatvisual",
+  "version": "${version}",
+  "name": "Nano Visual",
+  "description": "Space-themed visuals client: HUD, mini radar, trajectories, waypoints, Gemini AI and more.",
+  "environment": "client",
+  "mixins": [ { "config": "glatvisual.mixins.json", "environment": "client" } ],
+  "entrypoints": { "client": ["dev.glat.visual.GlatVisual"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": ">=26.3", "java": ">=25", "fabric-api": "*" }
+}

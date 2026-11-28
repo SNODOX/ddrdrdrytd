@@ -1,0 +1,23 @@
+{
+  "key.glatvisual.toggle.watermark": "Nano: toggle Watermark",
+  "key.glatvisual.toggle.coordinates": "Nano: toggle Coordinates",
+  "key.glatvisual.toggle.potions_hud": "Nano: toggle Potions HUD",
+  "key.glatvisual.toggle.armor_hud": "Nano: toggle Armor HUD",
+  "key.glatvisual.toggle.events_hud": "Nano: toggle Events HUD",
+  "key.glatvisual.toggle.totem_counter": "Nano: toggle Totem Counter",
+  "key.glatvisual.toggle.cooldowns": "Nano: toggle Cooldowns",
+  "key.glatvisual.toggle.session_stats": "Nano: toggle Session Stats",
+  "key.glatvisual.toggle.mini_radar": "Nano: toggle Mini Radar",
+  "key.glatvisual.toggle.targethud": "Nano: toggle TargetHUD",
+  "key.glatvisual.toggle.player_glow": "Nano: toggle Player Glow",
+  "key.glatvisual.toggle.trajectories": "Nano: toggle Trajectories",
+  "key.glatvisual.toggle.particles": "Nano: toggle Particles",
+  "key.glatvisual.toggle.waypoints": "Nano: toggle Waypoints",
+  "key.glatvisual.toggle.zoom": "Nano: toggle Zoom",
+  "key.glatvisual.toggle.damage_combo": "Nano: toggle Damage & Combo",
+  "key.glatvisual.toggle.price_tooltip": "Nano: toggle Price Tooltip",
+  "key.glatvisual.toggle.container_buttons": "Nano: toggle Container Buttons",
+  "key.glatvisual.toggle.gemini_hud_ai": "Nano: toggle Gemini HUD (!ai)",
+  "key.glatvisual.menu": "Nano: open menu",
+  "key.glatvisual.zoom": "Nano: zoom (hold)"
+}
